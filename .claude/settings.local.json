@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go build *)",
+      "Bash(wget -q https://services.gradle.org/distributions/gradle-8.4-bin.zip -O /tmp/gradle.zip)"
+    ]
+  }
+}
